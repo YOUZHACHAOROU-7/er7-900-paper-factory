@@ -1,8 +1,8 @@
 # ER7-900 Paper Factory
 
 This workspace is a practical starter kit for producing a journal-style paper on
-time-optimal trajectory planning of the ER7-900 industrial robot with as little
-extra learning overhead as possible.
+time-optimal trajectory planning for an ER7-900 industrial robot in handling
+operations, with as little extra learning overhead as possible.
 
 ## What is included
 
@@ -21,14 +21,15 @@ extra learning overhead as possible.
 
 Recommended topic:
 
-`基于改进灰狼优化算法的 ER7-900 工业机器人时间最优轨迹规划`
+`面向搬运作业的 ER7-900 工业机器人时间最优轨迹规划`
 
 This route is strong because it matches:
 
 - your robot model and manufacturer constraints;
 - the recent Chinese and English literature you collected;
 - a workflow that can be completed by MATLAB simulation first, then upgraded with
-  real teach-point or controller data.
+  real teach-point or controller data;
+- a realistic industrial application that fits ER7-900 payload and reach.
 
 ## Fast start
 
@@ -53,16 +54,15 @@ powershell -ExecutionPolicy Bypass -File .\automation\run_matlab_demo.ps1
 The current workspace is intentionally usable without blocking on new knowledge,
 but the following three inputs will significantly improve publication quality:
 
-1. Real task path points.
+1. Real handling task path points.
    Best form: 4-8 teach points from the ER7-900 controller, either joint angles
    or Cartesian points with fixed tool posture.
 2. Joint acceleration limits.
    The manual gives joint range and velocity limits, but not explicit
    acceleration limits. The demo uses conservative engineering placeholders.
-3. Real application scene.
-   For example: welding, picking, grinding, spraying, palletizing, or inspection.
-   This lets us rewrite the abstract, introduction, and experiment section so the
-   paper feels task-driven instead of purely algorithm-driven.
+3. Handling process details.
+   For example: box transfer, tray loading, part pick-and-place, or workstation
+   feeding. This lets us rewrite the experiment section with stronger realism.
 
 ## Honest boundary
 
@@ -71,14 +71,15 @@ we have real robot data, the paper should be positioned as:
 
 - MATLAB simulation validation;
 - ER7-900 parameter-constrained joint-space trajectory optimization;
-- comparative verification against baseline optimizers.
+- comparative verification against baseline optimizers;
+- a method study for handling operations.
 
 ## Next recommended step
 
 Send me any one of the following and I can immediately upgrade the paper:
 
-- a screenshot/export of actual teach points;
-- the target application scenario;
+- a screenshot or export of actual teach points;
+- a short description of the handling cycle;
 - the controller manual page containing acceleration or servo settings;
 - your preferred journal direction:
   `中文机械类`, `中文自动化类`, or `英文 SCI/MDPI 风格`.

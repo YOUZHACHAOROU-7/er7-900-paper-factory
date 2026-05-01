@@ -4,7 +4,7 @@
 
 The strongest current route is:
 
-`ER7-900 + 3-5-3 polynomial + improved GWO + MATLAB comparative simulation`
+`ER7-900 + handling operation + 3-5-3 polynomial + improved GWO + MATLAB comparative simulation`
 
 This is supported by both the English 2025 `Machines` paper and the 2025 Chinese
 paper on improved GWO.
@@ -51,6 +51,18 @@ Wrist inertia:
 - J4: 0.45 kg*m^2
 - J5: 0.45 kg*m^2
 - J6: 0.14 kg*m^2
+
+## Handling-scene framing
+
+The user confirmed the target application is handling. That gives the paper a
+stronger engineering story than a generic trajectory-optimization study.
+
+Recommended framing:
+
+- target task: repetitive pick-and-place or transfer handling;
+- objective: shorten cycle time while preserving smooth motion and constraint
+  feasibility;
+- contribution: improve throughput and reduce motion shock in handling cycles.
 
 ## Key modeling choice
 
