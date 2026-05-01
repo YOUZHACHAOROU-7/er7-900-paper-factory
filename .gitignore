@@ -1,0 +1,17 @@
+# OS
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# MATLAB generated files
+matlab/output/
+*.asv
+*.mlx.autosave
+*.m~ 
+
+# Logs and temp
+*.log
+*.tmp
